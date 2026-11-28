@@ -110,6 +110,12 @@ a:focus-visible, summary:focus-visible{
 	color: var(--orange); 
 }
 
+.desktop-nav a[aria-current="page"],
+.mobile-nav nav a[aria-current="page"]{
+	color: var(--orange);
+	font-weight: 700;
+}
+
 .button{ 
 	display: inline-flex; 
 	min-height: 54px; 

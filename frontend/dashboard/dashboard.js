@@ -280,4 +280,4 @@ taskDialog.addEventListener("click", (event) => {
     }
 });
 
-renderTasks();
+loadTasks();

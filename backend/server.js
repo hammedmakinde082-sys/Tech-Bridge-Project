@@ -69,6 +69,22 @@ app.get("/", (request, response) => {
     response.redirect("/home/");
 });
 
+app.get("/programs/", (request, response) => {
+    response.redirect(301, "/programs/programs.html");
+});
+
+app.get("/challenges/", (request, response) => {
+    response.redirect(301, "/challenges/challenges.html");
+});
+
+app.get("/dashboard/", (request, response) => {
+    response.redirect(301, "/dashboard/dashboard.html");
+});
+
+app.get("/tasks/", (request, response) => {
+    response.redirect(301, "/tasks/tasks.html");
+});
+
 app.use(express.static(websiteDirectory));
 
 app.use((error, request, response, next) => {

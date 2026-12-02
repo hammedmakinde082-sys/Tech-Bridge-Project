@@ -9,7 +9,7 @@ npm install
 npm start
 ```
 
-Open the site at <http://localhost:3000/> or the dashboard at <http://localhost:3000/dashboard/>. The Express server serves the website from `../frontend` and exposes its API on the same origin.
+Open the site at <http://localhost:3000/> or the dashboard at <http://localhost:3000/dashboard/dashboard.html>. The Express server serves the website from `../frontend` and exposes its API on the same origin. The former `/programs/`, `/challenges/`, `/dashboard/`, and `/tasks/` page URLs redirect to their renamed HTML files.
 
 ## Endpoints
 
